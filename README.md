@@ -1,2 +1,43 @@
-# Mate_AI-Complete-Backend-using-Node.JS-Express-Mongoose
-Mate_AI is a web application platform built on the MERN stack that serves as an AI-powered study companion for students. Inspired by tools like Google NotebookLM, the platform allows users to upload academic materials and interact with that content through natural language conversation, auto-generated quizzes, flashcards, and mind maps.
+# Mate AI
+
+Mate AI is a MERN study assistant that lets students upload notes and use Gemini-powered tools for chat, summaries, quizzes, flashcards, search, dashboard analytics, and results history.
+
+## Project Structure
+
+```text
+mate_ai/
+  Backend/   Express, MongoDB, auth, uploads, Gemini services, API routes
+  Frontend/  React, Vite, frontend pages, components, styles
+  .env       Local backend environment variables
+```
+
+## Run Locally
+
+Install dependencies in both apps if needed:
+
+```bash
+npm --prefix Frontend install
+npm --prefix Backend install
+```
+
+Start the backend:
+
+```bash
+npm run backend
+```
+
+Start the frontend in another terminal:
+
+```bash
+npm run client
+```
+
+Run the full health check:
+
+```bash
+npm run health
+```
+
+## Environment
+
+Create `.env` in the project root using `.env.example` as a template. The backend reads this root `.env` file.

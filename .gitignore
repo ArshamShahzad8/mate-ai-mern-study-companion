@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+# Build output
+dist/
+Backend/dist/
+Frontend/dist/
+build/
+Backend/build/
+Frontend/build/
+.next/
+Backend/.next/
+Frontend/.next/
+coverage/
+Backend/coverage/
+Frontend/coverage/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+Backend/.env
+Frontend/.env
+
+# Runtime uploads
+Backend/uploads/*
+!Backend/uploads/.gitkeep
+
+# Logs and editor files
+*.log
+npm-debug.log*
+.DS_Store
+.vscode/
+.idea/
